@@ -1,0 +1,33 @@
+{
+  "name": "pi-extensions",
+  "version": "0.1.0",
+  "description": "Personal collection of Pi Coding Agent extensions (dual-agent, image-limit, tps)",
+  "type": "module",
+  "keywords": [
+    "pi-package"
+  ],
+  "scripts": {
+    "test": "node --experimental-strip-types --test extensions/dual-agent/broker.test.ts extensions/image-limit/prune.test.ts"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/dual-agent/index.ts",
+      "./extensions/image-limit/index.ts",
+      "./extensions/tps.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-agent-core": { "optional": true },
+    "@earendil-works/pi-ai": { "optional": true },
+    "@earendil-works/pi-coding-agent": { "optional": true },
+    "@earendil-works/pi-tui": { "optional": true },
+    "typebox": { "optional": true }
+  }
+}
